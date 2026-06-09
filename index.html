@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nithin A V — ECE Engineer · Web Developer · Tech Enthusiast</title>
+<meta name="description" content="Portfolio of Nithin A V — Electronics & Communication Engineering student specializing in Embedded Systems, Web Development, AI, and VLSI." />
+<meta name="author" content="Nithin A V" />
+<meta property="og:title" content="Nithin A V — ECE Engineer Portfolio" />
+<meta property="og:description" content="Futuristic portfolio of an ECE engineer · embedded systems · web · VLSI." />
+<meta property="og:type" content="website" />
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+<!-- App CSS -->
+<link rel="stylesheet" href="css/style.css" />
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Nithin A V",
+  "jobTitle":"Electronics & Communication Engineer",
+  "knowsAbout":["Embedded Systems","VLSI","Web Development","AI"],
+  "sameAs":["https://github.com/","https://linkedin.com/"]
+}
+</script>
+</head>
+<body>
+
+<!-- ============ LOADER ============ -->
+<div id="loader" class="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">
+    <span class="loader-tag">BOOTING SYSTEM</span>
+    <div class="loader-progress"><div class="loader-progress-bar" id="loaderBar"></div></div>
+    <span class="loader-percent" id="loaderPct">0%</span>
+  </div>
+</div>
+
+<!-- ============ SCROLL PROGRESS ============ -->
+<div class="scroll-progress"><div id="scrollBar"></div></div>
+
+<!-- ============ CURSOR GLOW ============ -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg fixed-top nav-glass" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="#hero">
+      <span class="brand-dot"></span>Nithin<span class="text-neon">A V</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navItems">
+      <i class="bi bi-list"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navItems">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certs">Certs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <button id="themeToggle" class="btn btn-sm btn-ghost" aria-label="Toggle theme">
+            <i class="bi bi-moon-stars"></i>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="hero" class="hero-section">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="container position-relative text-center hero-content">
+    <div class="hero-tag mb-3">I'm</div>
+    <h1 class="hero-title">NITHIN <span class="text-neon">A V</span></h1>
+    <p class="hero-sub">
+      <span id="typewriter"></span><span class="caret">|</span>
+    </p>
+    <p class="hero-lead mx-auto">
+      Engineer with a passion for tech, creativity, and impact
+    </p>
+    <div class="hero-cta mt-4 d-flex gap-3 justify-content-center flex-wrap">
+      <a href="#projects" class="btn btn-neon">
+        <i class="bi bi-rocket-takeoff me-2"></i> View Projects
+      </a>
+      <a href="https://drive.google.com/file/d/14PDf5pVyOvf7GIIIi4gE6dneimRGv3Ip/view?usp=sharing" target="_blank" rel="noreferrer" class="btn btn-outline-neon">
+        <i class="bi bi-download me-2"></i> Download Resume
+      </a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span></span><small></small>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">01 · IDENTITY</span>
+      <h2 class="section-title">About <span class="text-neon">the engineer.</span></h2>
+    </div>
+    <div class="row g-4 align-items-stretch mt-4">
+      <div class="col-lg-7" data-reveal>
+        <div class="glass-card p-4 p-md-5 h-100">
+          <p class="lead">
+            I'm <strong>Nithin A V</strong>, B.Tech student passionate about technology and innovation. Driven by curiosity,
+             I'm diving deep into engineering fundamentals and eagerly tackling new challenges. My interests span AI,
+              automation and software development and I'm committed to continuous learning and hands-on experience.
+          </p>
+          <p>
+            My focus spans <span class="text-neon">Software Engineering</span>,
+            <span class="text-neon">Hardware Automation</span>, <span class="text-neon">AI</span> and
+            <span class="text-neon">Web Development</span>. I love prototyping hardware,
+            writing code and crafting interfaces that feel alive.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <span class="chip">Web dev</span>
+            <span class="chip">Python</span>
+            <span class="chip">IoT</span>
+            <span class="chip">AI</span>
+            <span class="chip">ML</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5" data-reveal>
+        <div class="row g-3 h-100">
+          <div class="col-6"><div class="stat-card"><div class="stat-num" data-count="5">0</div><div class="stat-label">Projects</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="stat-num" data-count="6">0</div><div class="stat-label">Certifications</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="stat-num" data-count="3">0</div><div class="stat-label">Internships</div></div></div>
+          <div class="col-6"><div class="stat-card"><div class="stat-num" data-count="84" data-suffix="%">0</div><div class="stat-label">CGPA Avg</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">02 · TIMELINE</span>
+      <h2 class="section-title">Experience <span class="text-neon">log.</span></h2>
+    </div>
+    <div class="timeline mt-5">
+      <div class="t-item" data-reveal>
+        <div class="t-node"></div>
+        <div class="glass-card t-card">
+          <div class="t-meta">2025 · INTERNSHIP</div>
+          <h3>Hyundai Motor Corp</h3>
+          <p>Hands-on exposure to automotive electronics, embedded ECUs, PLC programming and quality testing of in-vehicle modules.</p>
+          <div class="d-flex flex-wrap gap-2"><span class="chip">Automotive</span><span class="chip">ECU</span><span class="chip">PLC</span></div>
+        </div>
+      </div>
+      <div class="t-item" data-reveal>
+        <div class="t-node"></div>
+        <div class="glass-card t-card">
+          <div class="t-meta">2024 · INTERNSHIP</div>
+          <h3>Izeon Innovatives</h3>
+          <p>Worked on IoT-driven product prototypes, integrating sensors, Firebase and dashboards for real-time telemetry.</p>
+          <div class="d-flex flex-wrap gap-2"><span class="chip">IoT</span><span class="chip">Firebase</span><span class="chip">Dashboards</span></div>
+        </div>
+      </div>
+      <div class="t-item" data-reveal>
+        <div class="t-node"></div>
+        <div class="glass-card t-card">
+          <div class="t-meta">2023 · INTERNSHIP</div>
+          <h3>NSIC — Embedded Systems</h3>
+          <p>Trained on microcontroller programming, PCB fundamentals and embedded C with industry-grade workflows.</p>
+          <div class="d-flex flex-wrap gap-2"><span class="chip">Embedded C</span><span class="chip">PCB</span><span class="chip">MCU</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">03 · BUILDS</span>
+      <h2 class="section-title">Selected <span class="text-neon">projects.</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <article class="project-card tilt">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#0a2540,#5b21b6);">
+            <i class="bi bi-mic-fill project-icon"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">EMBEDDED · ACCESSIBILITY</div>
+            <h3>Voice Controlled Wheelchair</h3>
+            <p>Arduino-driven mobility device responding to voice commands via Bluetooth, with safety overrides.</p>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <span class="chip">Arduino</span><span class="chip">Bluetooth</span><span class="chip">Embedded C</span>
+            </div>
+            <a href="https://drive.google.com/drive/folders/1n-7rxclzJzV7Tp2GKdXrTQFnRstovurh?usp=sharing" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline-neon w-100">
+              View Details <i class="bi bi-arrow-up-right ms-1"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <article class="project-card tilt">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#0ea5e9,#7c3aed);">
+            <i class="bi bi-heart-pulse-fill project-icon"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">IoMT · DASHBOARD</div>
+            <h3>VitaLog — IoMT Healthcare</h3>
+            <p>Live patient vitals streamed from sensors to a Firebase-backed dashboard with anomaly alerts.</p>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <span class="chip">IoT</span><span class="chip">Firebase</span><span class="chip">Web</span>
+            </div>
+            <a href="https://drive.google.com/drive/folders/1yelAm43C0iMwxE-ddoTDmLnV9ZOTrHFG" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline-neon w-100">
+              View Details <i class="bi bi-arrow-up-right ms-1"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <article class="project-card tilt">
+          <div class="project-thumb" style="background:linear-gradient(135deg,#ef4444,#f59e0b);">
+            <i class="bi bi-shield-exclamation project-icon"></i>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">SAFETY · MOBILE</div>
+            <h3>First Response Matrix</h3>
+            <p>Emergency-response coordination app routing nearest responders and live-tracking incident state.</p>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <span class="chip">Web</span><span class="chip">Maps</span><span class="chip">Database</span>
+            </div>
+            <a href="https://giannisnithin.github.io/first_response_matrix/" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline-neon w-100">
+              View Details <i class="bi bi-arrow-up-right ms-1"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">04 · STACK</span>
+      <h2 class="section-title">Skills <span class="text-neon">arsenal.</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-lg-7" data-reveal>
+        <div class="glass-card p-4 p-md-5">
+          <div class="skill-row" data-skill="92"><span>HTML</span><div class="bar"><i></i></div><b>92%</b></div>
+          <div class="skill-row" data-skill="88"><span>CSS</span><div class="bar"><i></i></div><b>88%</b></div>
+          <div class="skill-row" data-skill="85"><span>JavaScript</span><div class="bar"><i></i></div><b>85%</b></div>
+          <div class="skill-row" data-skill="84"><span>Bootstrap</span><div class="bar"><i></i></div><b>84%</b></div>
+          <div class="skill-row" data-skill="82"><span>Python</span><div class="bar"><i></i></div><b>82%</b></div>
+          <div class="skill-row" data-skill="80"><span>Arduino</span><div class="bar"><i></i></div><b>80%</b></div>
+          <div class="skill-row" data-skill="75"><span>Firebase</span><div class="bar"><i></i></div><b>75%</b></div>
+          <div class="skill-row" data-skill="72"><span>SQL</span><div class="bar"><i></i></div><b>72%</b></div>
+          <div class="skill-row" data-skill="86"><span>Embedded Systems</span><div class="bar"><i></i></div><b>86%</b></div>
+          <div class="skill-row" data-skill="84"><span>Web Development</span><div class="bar"><i></i></div><b>84%</b></div>
+        </div>
+      </div>
+      <div class="col-lg-5" data-reveal>
+        <div class="glass-card p-4 p-md-5 h-100">
+          <div class="section-num mb-3">// orbit</div>
+          <div class="tech-orbit">
+            <div class="orbit-core"><i class="bi bi-cpu-fill"></i></div>
+            <div class="orbit orbit-1">
+              <span><i class="bi bi-filetype-html"></i></span>
+              <span><i class="bi bi-filetype-css"></i></span>
+              <span><i class="bi bi-filetype-js"></i></span>
+              <span><i class="bi bi-bootstrap"></i></span>
+            </div>
+            <div class="orbit orbit-2">
+              <span><i class="bi bi-filetype-py"></i></span>
+              <span><i class="bi bi-fire"></i></span>
+              <span><i class="bi bi-database-fill"></i></span>
+              <span><i class="bi bi-motherboard-fill"></i></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">05 · WINS</span>
+      <h2 class="section-title">Hackathons & <span class="text-neon">achievements.</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-md-6" data-reveal>
+        <div class="glass-card spotlight p-4 p-md-5 h-100">
+          <i class="bi bi-trophy-fill achievement-icon"></i>
+          <h3 class="mt-3">Hack the Horizon 2.0</h3>
+          <p>Built and pitched an embedded-AI prototype within 24 hours, advancing through multiple judging rounds.</p>
+        </div>
+      </div>
+      <div class="col-md-6" data-reveal>
+        <div class="glass-card spotlight p-4 p-md-5 h-100">
+          <i class="bi bi-mic-fill achievement-icon"></i>
+          <h3 class="mt-3">ITDECC — 2025 Conference</h3>
+          <p>Presented original research on emerging ECE applications at the ITDECC international conference.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certs" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">06 · CREDENTIALS</span>
+      <h2 class="section-title">Certifications <span class="text-neon">gallery.</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <a href="https://drive.google.com/file/d/12YRqJh5HhZlp10F-wsNcAYYrjq-j7Rlo/view" target="_blank" rel="noreferrer" class="cert-card">
+          <div class="cert-glow"></div>
+          <div class="cert-icon"><i class="bi bi-cpu"></i></div>
+          <div class="cert-issuer">UDEMY Online Certifications</div>
+          <h3>Verilog HDL: VLSI Hardware Design Comprehensive Masterclass </h3>
+          <span class="cert-link">Open Certificate <i class="bi bi-box-arrow-up-right"></i></span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <a href="https://drive.google.com/file/d/1B-BfF8VPHNLZK-0Nv7Y5hvtsItj3AZF9/view?usp=sharing" target="_blank" rel="noreferrer" class="cert-card">
+          <div class="cert-glow"></div>
+          <div class="cert-icon"><i class="bi bi-filetype-py"></i></div>
+          <div class="cert-issuer">NPTEL Online Certifications</div>
+          <h3>Python for Data Science</h3>
+          <span class="cert-link">Open Certificate <i class="bi bi-box-arrow-up-right"></i></span>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-4" data-reveal>
+        <a href="https://www.credly.com/badges/f7b4c52b-3d1d-419f-a6ef-d8e38b098c0a" target="_blank" rel="noreferrer" class="cert-card">
+          <div class="cert-glow"></div>
+          <div class="cert-icon"><i class="bi bi-robot"></i></div>
+          <div class="cert-issuer">IBM Skillbuild</div>
+          <h3>Getting Started with Artificial Intelligence</h3>
+          <span class="cert-link">Open Certificate <i class="bi bi-box-arrow-up-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="section-num">07 · TRANSMIT</span>
+      <h2 class="section-title">Get in <span class="text-neon">Touch</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+      <div class="col-lg-7" data-reveal>
+        <form  id="contactForm" class="glass-card p-4 p-md-5" novalidate>
+          <div class="form-floating mb-3">
+            <input type="text" name="name" class="form-control" id="cfName" placeholder="Name" required maxlength="80" autocomplete="name" />
+            <label for="cfName">Your name</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="email" name="email" class="form-control" id="cfEmail" placeholder="Email" required maxlength="160" autocomplete="email" />
+            <label for="cfEmail">Email address</label>
+          </div>
+          <div class="form-floating mb-3">
+            <textarea class="form-control" name="message" id="cfMsg" placeholder="Message" style="height:140px" required maxlength="1000"></textarea>
+            <label for="cfMsg">Message</label>
+          </div>
+          <div id="cfError" class="text-danger small mb-2"></div>
+          <button type="submit" class="btn btn-neon w-100">
+            <i class="bi bi-send-fill me-2"></i> Send Transmission
+          </button>
+        </form>
+      </div>
+      <div class="col-lg-5" data-reveal>
+        <div class="glass-card p-4 mb-3">
+          <div class="section-num mb-2">// direct</div>
+          <a href="mailto:nithinvijay1922@gmail.com" class="contact-direct">
+            <i class="bi bi-envelope-fill"></i> nithinvijay1922@gmail.com
+          </a>
+        </div>
+        <div class="glass-card p-4 mb-3">
+          <div class="section-num mb-3">// social</div>
+          <div class="d-flex gap-2 flex-wrap">
+            <a class="social-btn" href="https://github.com/Giannisnithin" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a class="social-btn" href="https://www.linkedin.com/in/nithin-a-v-a924082bb/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a class="social-btn" href="https://www.instagram.com/_nithin_vijayakumar/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a class="social-btn" href="mailto:nithinvijay1922@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+          </div>
+        </div>
+        <a href="https://drive.google.com/file/d/14PDf5pVyOvf7GIIIi4gE6dneimRGv3Ip/view?usp=sharing" target="_blank" rel="noreferrer" download class="resume-cta">
+          <div>
+            <div class="section-num text-white-50">// payload</div>
+            <div class="resume-cta-title">Download Resume</div>
+          </div>
+          <i class="bi bi-download"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <div class="footer-meta">© <span id="year"></span> Nithin A V </div>
+    <div class="d-flex gap-2">
+      <a class="social-btn sm" href="https://github.com/Giannisnithin" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a class="social-btn sm" href="https://www.linkedin.com/in/nithin-a-v-a924082bb/" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a class="social-btn sm" href="https://www.instagram.com/_nithin_vijayakumar/" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+    </div>
+    <button id="toTop" class="btn btn-sm btn-ghost"><i class="bi bi-arrow-up"></i> Top</button>
+  </div>
+</footer>
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="js/three-hero.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
